@@ -64,6 +64,13 @@ The counter increments from 0 to 15 and returns to 0. It includes reset function
 - Bitstream generation: Completed
 - - Physical FPGA testing: Not performed (hardware unavailable).
 
+
+## 🚀 Live Demo
+
+[View Interactive FPGA Counter Demo](https://udaykiran47136.github.io/4-bit-Counter-FPGA/)
+
+---
+
 ## Author
 Mandla Uday Kiran
 
